@@ -9,6 +9,10 @@ css:
 
 {% assign charter = site.data.charter | first %}
 
+<p class="dd-note">This page is maintained by the CERMICS working group on sustainable development.
+It is a space of free expression for the group: its content does not represent an official position
+of the lab's direction.</p>
+
 CERMICS has adopted a **sustainability charter** to reduce the environmental impact of its research
 activities (travel, conferences, digital tools) on a trajectory compatible with the IPCC
 recommendations. The charter is a collective and living document: it is discussed every year at a
