@@ -1,0 +1,130 @@
+# Liens de la section « Resources » de index.md, affichés en cartes cliquables.
+# Tous les liens ont été vérifiés le 2026-11-26.
+#
+# Une entrée par groupe :
+#   group   titre du groupe (anglais)
+#   intro   phrase d'introduction (optionnel)
+#   links   liste de liens :
+#     name  nom affiché
+#     url   adresse complète (vérifier qu'elle répond avant d'ajouter)
+#     desc  une phrase en anglais
+#     lang  FR, EN ou FR/EN (langue de la page liée)
+#
+# Écartés volontairement (contenu jugé trop militant pour la page du labo) : tribune
+# environnement de la SMF (2024), interviews Thinkerview / Mediapart / France Inter.
+# Retirés à la demande de Loucas (2026-11-26) : LMJL (Nantes), Cours des Mines de Jancovici,
+# chaîne Le Réveilleur.
+
+- group: Neighbouring labs at École des Ponts
+  links:
+    - name: LVMT
+      url: https://www.lvmt.fr/charte-dengagement-du-laboratoire-ville-mobilite-transport-pour-la-reduction-des-impacts-environnementaux-des-activites-de-recherche/
+      desc: Commitment charter of the Laboratoire Ville Mobilité Transport to reduce the environmental impact of its research, with targets on work travel.
+      lang: FR
+    - name: Navier 1point5
+      url: https://navier-lab.fr/le-laboratoire/navier1point5/
+      desc: Working group of the Navier lab, with a carbon footprint based on the Labos 1point5 method, workshops and reduction measures.
+      lang: FR
+    - name: LEESU
+      url: https://www.leesu.fr/groupe-de-travail-developpement-durable-du-leesu
+      desc: Sustainability working group of the water, environment and urban systems lab, preparing an environmental charter.
+      lang: FR
+
+- group: Other mathematics labs
+  links:
+    - name: CEREMADE (Paris-Dauphine)
+      url: https://www.ceremade.dauphine.fr/en/presentation/committees/environmental-responsibility.html
+      desc: Environmental responsibility committee, carbon footprint with GES 1point5 and proposed reduction measures.
+      lang: EN/FR
+    - name: IMB (Bordeaux)
+      url: https://www.math.u-bordeaux.fr/en/missions/environnement
+      desc: Environmental transition group. Labs-in-transition charter (2023), air-travel recommendation (2024) and a self-assessment form for conferences.
+      lang: EN/FR
+    - name: MAP5 (Université Paris Cité)
+      url: https://map5.mi.parisdescartes.fr/actions-societales/map1-5/
+      desc: MAP1.5 working group. The lab council adopted its charter unanimously in 2023.
+      lang: FR
+
+- group: Research and sustainability
+  links:
+    - name: Labos 1point5
+      url: https://labos1point5.org
+      desc: Research collective that helps labs measure and reduce their environmental footprint. We use its tools for our carbon footprint.
+      lang: FR
+    - name: Ma Terre en 180 minutes
+      url: https://materre.osug.fr/
+      desc: Workshop in which the members of a lab build scenarios to cut their own lab's carbon footprint.
+      lang: FR
+    - name: “Ça chauffe…”
+      url: https://vulgarisation.fr/projet/ca_chauffe_nomade
+      desc: Exhibition by Julien Bobroff's team (La Physique Autrement) on how research faces the environmental crisis.
+      lang: FR
+    - name: EcoInfo (CNRS)
+      url: https://ecoinfo.cnrs.fr/
+      desc: CNRS group on reducing the environmental impact of digital technology in research and higher education.
+      lang: FR
+    - name: Climathics (CIRM)
+      url: https://www.carmin.tv/fr/collections/climathics
+      desc: Lectures from a week at CIRM for mathematicians who want to bring climate issues into their research and teaching.
+      lang: FR
+    - name: Institute of Mathematics for Planet Earth
+      url: https://impt.math.cnrs.fr/en/impt/
+      desc: CNRS institute supporting mathematical research on climate, environment and the living planet.
+      lang: FR/EN
+
+- group: Institutional framework
+  links:
+    - name: CNRS ethics committee (2022)
+      url: https://comite-ethique.cnrs.fr/en/comets-opinion-integrating-environmental-issues-into-the-conduct-of-research-an-ethical-responsibility/
+      desc: "COMETS opinion: integrating environmental issues into the conduct of research is an ethical responsibility."
+      lang: FR/EN
+    - name: CNRS Mathematics recommendations (2024)
+      url: https://www.insmi.cnrs.fr/sites/institut_insmi/files/download-file/recommandation_DD_avril_2024.pdf
+      desc: Recommendations of the CNRS institute for mathematics on the environmental impact of research practices (PDF).
+      lang: FR
+    - name: CNU sections 25 and 26 (2024)
+      url: https://cnu25.pages.math.cnrs.fr/Documents/Motion_Environnement_2024.pdf
+      desc: The national committees evaluating mathematicians commit not to penalise those who choose to reduce their environmental impact (PDF).
+      lang: FR
+    - name: CNRS sustainability plan (2025)
+      url: https://www.cnrs.fr/en/update/cnrs-global-player-environmental-transition-and-social-responsibility
+      desc: The first CNRS-wide plan for environmental transition and social responsibility, down to lab research practices.
+      lang: FR/EN
+
+- group: Talks and videos
+  links:
+    - name: Jean-Marc Jancovici at École des Ponts (2015)
+      url: https://www.youtube.com/watch?v=0dhVL2gTJsc
+      desc: "Inaugural lecture: L'homme et l'énergie, des amants terribles."
+      lang: FR
+    - name: Valérie Masson-Delmotte, the 6th IPCC report
+      url: https://www.youtube.com/watch?v=QRnmO4nakWQ
+      desc: One-hour lecture by the former co-chair of IPCC Working Group I, at the University of Liège.
+      lang: FR
+    - name: Christophe Cassou, climate change
+      url: https://www.youtube.com/watch?v=GnH_p6_53Cw
+      desc: "Public lecture by the CNRS climate scientist: a physical reality, a challenge for humanity."
+      lang: FR
+
+- group: Understanding the issues
+  links:
+    - name: IPCC, summary for policymakers
+      url: https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf
+      desc: Official summary of the IPCC's sixth assessment cycle (2023, PDF).
+      lang: EN
+    - name: Planetary boundaries
+      url: https://www.stockholmresilience.org/research/planetary-boundaries.html
+      desc: The Stockholm Resilience Centre's reference page on the nine planetary boundaries.
+      lang: EN
+    - name: ADEME
+      url: https://www.ademe.fr
+      desc: The French agency for ecological transition. Data, guides and emission factors.
+      lang: FR
+    - name: UVED
+      url: https://www.uved.fr
+      desc: Free online courses and videos on environment and sustainable development, by French universities.
+      lang: FR
+    - name: The Shift Project
+      url: https://theshiftproject.org
+      desc: Think tank on the low-carbon transition, with reports on higher education and on digital technology.
+      lang: FR/EN

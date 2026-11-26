@@ -1,0 +1,29 @@
+# Assemblées générales « Développement durable » du CERMICS,
+# de la plus récente à la plus ancienne (nouvelle AG en haut).
+#
+# Champs :
+#   year          année de l'AG (obligatoire)
+#   date          date au format AAAA-MM-JJ (obligatoire)
+#   participants  texte libre, ex. "about 20 participants" (optionnel)
+#   slides        chemin du PDF de la présentation (optionnel)
+#   slides_lang   langue de la présentation, ex. "English" (optionnel)
+#   summary       chemin du PDF du compte rendu (optionnel)
+#   summary_lang  langue du compte rendu, ex. "French" (optionnel)
+#   highlights    liste de points clés, en Markdown, entre guillemets doubles
+#
+# Les PDF vont dans assets/docs/ et sont nommés ag-AAAA-presentation.pdf
+# et ag-AAAA-resume.pdf.
+
+- year: 2026
+  date: 2026-11-10
+  participants: "about 20 participants"
+  slides: /assets/docs/ag-2026-presentation.pdf
+  slides_lang: English
+  summary: /assets/docs/ag-2026-resume.pdf
+  summary_lang: French
+  highlights:
+    - "**Training**: a climate workshop (Climate Fresk or 2 Tonnes, about 3 hours) is now mandatory for PhD students of the EDMH doctoral school. The lab organises a session in February–March, with dates announced in January."
+    - "**Charter**: the poster is displayed in the coffee room, and the Assembly supported publishing the charter on this public page."
+    - "**Revision**: proposal to hold the Assembly every year and to revise the charter every two years, the first revision in 2027."
+    - "**Quantified targets**: no consensus yet. First step: a diagnosis of the lab's emissions from the Labos 1point5 data (2022–2025), to be discussed at the next Assembly."
+    - "**Beyond the charter**: fact sheets on sustainability (orders of magnitude, footprint of research) will be added to this page."

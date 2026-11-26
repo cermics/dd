@@ -1,0 +1,15 @@
+# Éditions de la charte de développement durable du CERMICS,
+# de la plus récente à la plus ancienne. La première entrée est l'édition
+# en vigueur ; les suivantes s'affichent en « Previous editions ».
+#
+# Champs :
+#   edition    année de l'édition (obligatoire)
+#   pdf        chemin de l'affiche A1 en PDF (obligatoire)
+#   thumbnail  vignette de l'affiche, ~400 px de large (optionnel)
+#
+# Le texte intégral de l'édition en vigueur est dans charte.md (URL /charte/) :
+# le mettre à jour en même temps que le PDF.
+
+- edition: 2026
+  pdf: /assets/docs/charte-dd-cermics-2026.pdf
+  thumbnail: /assets/images-dd/charte-dd-cermics-2026.jpg

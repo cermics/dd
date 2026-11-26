@@ -1,0 +1,305 @@
+/* Page développement durable du CERMICS.
+   Chargée uniquement par index.md et charte.md (front matter `css:`).
+   N'utilise que les variables du thème Beautiful Jekyll (--text-col, --link-col,
+   --hover-col, --navbar-border-col, --header-font, --mid-col) pour rester
+   cohérente avec le reste du site. */
+
+/* --- Rythme vertical des sections --- */
+
+main h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.25rem;
+}
+
+main h2 + ul,
+main h2 + ol {
+  margin-top: 0;
+}
+
+/* --- Encadré contacts --- */
+
+.dd-contacts {
+  background: #F2F8F9;
+  background: color-mix(in srgb, var(--hover-col) 6%, transparent);
+  border-left: 4px solid var(--hover-col);
+  padding: .9rem 1.1rem;
+  margin: 1.5rem 0;
+}
+
+/* --- Sommaire : même typographie que la barre de navigation --- */
+
+.dd-toc {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem 1.75rem;
+  margin: 2.25rem 0 0;
+  padding: .85rem 0;
+  border-top: 1px solid var(--navbar-border-col);
+  border-bottom: 1px solid var(--navbar-border-col);
+  font-family: var(--header-font);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.dd-toc a,
+.dd-toc a:visited {
+  color: var(--text-col);
+  text-decoration: none;
+}
+
+.dd-toc a:hover,
+.dd-toc a:focus {
+  color: var(--hover-col);
+}
+
+/* --- Boutons : style des boutons de pagination du thème --- */
+
+.dd-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: 1.25rem 0 0;
+}
+
+.dd-buttons a,
+.dd-buttons a:visited {
+  display: inline-block;
+  padding: .6rem 1rem;
+  border: 1px solid var(--navbar-border-col);
+  background: var(--page-col);
+  color: var(--text-col);
+  font-family: var(--header-font);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
+
+.dd-buttons a:hover,
+.dd-buttons a:focus {
+  background: var(--hover-col);
+  border-color: var(--hover-col);
+  color: var(--page-col);
+}
+
+/* --- Charte : affiche à gauche, texte à droite, alignés en haut --- */
+
+.dd-charter {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin: 0 0 1.875rem;
+}
+
+.dd-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--navbar-border-col);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, .12);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.dd-poster:hover img,
+.dd-poster:focus img {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .16);
+}
+
+.dd-charter-text > :first-child {
+  margin-top: 0;
+}
+
+.dd-charter-text p {
+  margin: 0 0 1rem;
+}
+
+.dd-charter-text .dd-buttons {
+  margin: 1.5rem 0 0;
+}
+
+.dd-charter-text ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.dd-charter-text li + li {
+  margin-top: .35rem;
+}
+
+/* --- Assemblées générales --- */
+
+.dd-ag {
+  border-left: 4px solid var(--hover-col);
+  padding: .1rem 0 .1rem 1.25rem;
+  margin: 1.875rem 0;
+}
+
+.dd-ag h3 {
+  margin-top: .2rem;
+  margin-bottom: .3rem;
+}
+
+.dd-ag .dd-meta {
+  margin: 0;
+}
+
+.dd-ag .dd-buttons {
+  margin: 1rem 0 1.25rem;
+}
+
+.dd-meta,
+.dd-note {
+  color: var(--mid-col);
+  font-size: .95rem;
+}
+
+.dd-note {
+  font-style: italic;
+}
+
+/* --- Phrase d'accroche de la charte (page /charte/) --- */
+
+.dd-lead {
+  font-size: 1.15rem;
+  border-left: 4px solid var(--hover-col);
+  padding-left: 1.1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+/* --- Ressources : cartes cliquables --- */
+
+.dd-res-group {
+  margin: 2.25rem 0 .9rem;
+  font-family: var(--header-font);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--mid-col);
+}
+
+.dd-res-intro {
+  margin: -.4rem 0 1rem;
+  font-size: .95rem;
+  color: var(--mid-col);
+}
+
+.dd-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: .9rem;
+}
+
+.dd-card,
+.dd-card:visited {
+  display: block;
+  padding: .9rem 1rem 1rem;
+  border: 1px solid var(--navbar-border-col);
+  background: var(--page-col);
+  color: var(--text-col);
+  text-decoration: none;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.dd-card:hover,
+.dd-card:focus {
+  transform: translateY(-2px);
+  border-color: var(--hover-col);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+  color: var(--text-col);
+  text-decoration: none;
+}
+
+.dd-card-title {
+  display: block;
+  font-family: var(--header-font);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--link-col);
+}
+
+.dd-card:hover .dd-card-title,
+.dd-card:focus .dd-card-title {
+  color: var(--hover-col);
+}
+
+.dd-card-lang {
+  margin-left: .35rem;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+  color: var(--mid-col);
+  vertical-align: middle;
+}
+
+.dd-card-desc {
+  display: block;
+  margin-top: .35rem;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+/* --- Mobile --- */
+
+@media (max-width: 576px) {
+  .dd-toc {
+    gap: .4rem 1.1rem;
+  }
+  .dd-charter {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .dd-poster {
+    width: 160px;
+  }
+}
+
+/* --- Impression / export PDF : ne pas couper les blocs entre deux pages --- */
+
+@media print {
+  /* Bootstrap impose 992 px de large à l'impression : le texte devient minuscule en A4. */
+  body,
+  .container,
+  .container-md {
+    min-width: 0 !important;
+  }
+  footer {
+    display: none !important;
+  }
+  .dd-card,
+  .dd-ag,
+  .dd-contacts {
+    break-inside: avoid;
+  }
+  main h2,
+  .dd-res-group {
+    break-after: avoid;
+  }
+  .dd-card {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+  .dd-card,
+  .dd-card *,
+  .dd-buttons a,
+  .dd-toc a {
+    text-decoration: none !important;
+  }
+  .dd-contacts {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 12mm 10mm;
+}
